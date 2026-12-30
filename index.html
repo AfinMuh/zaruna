@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zaruna: pembukuan usaha, datanya di tanganmu</title>
+<meta name="description" content="Kasir, invoice, stok, gaji, dan laporan keuangan dalam satu aplikasi Windows. Semua data tersimpan di komputermu sendiri. Coba 30 hari.">
+<link rel="canonical" href="https://zaruna.vevib.com/">
+<meta property="og:type" content="website"><meta property="og:url" content="https://zaruna.vevib.com/">
+<meta property="og:title" content="Zaruna: pembukuan usaha, datanya di tanganmu">
+<meta property="og:description" content="Kasir, invoice, stok, gaji, dan laporan keuangan dalam satu aplikasi Windows.">
+<meta property="og:image" content="https://zaruna.vevib.com/img/bagikan.jpg"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#12160f">
+<link rel="icon" href="icon.png"><link rel="preload" href="font.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="gaya.css">
+</head>
+<body>
+<a class="lewati" href="#isi">Langsung ke isi</a>
+<header class="atas">
+  <a class="nama" href="#"><img src="icon.png" alt="" width="32" height="32">Zaruna</a>
+  <nav aria-label="Utama"><a href="#coba">Cara kerja</a><a href="#data">Data</a><a href="#modul">Modul</a><a href="#tanya">Tanya jawab</a></nav>
+  <a class="tbl" data-unduh href="#mulai">Unduh</a>
+</header>
+
+<main id="isi">
+<section class="hero">
+  <div class="hero-t">
+    <h1>Pembukuan usahamu, datanya di&nbsp;tanganmu</h1>
+    <div>
+      <p>Kasir, invoice, stok, gaji, dan laporan keuangan dalam satu aplikasi Windows. Semua tersimpan di komputermu sendiri.</p>
+      <a class="tbl besar" data-unduh href="#mulai">Unduh untuk Windows</a>
+      <p class="ket">Coba semua modul selama 30 hari, tanpa mendaftar.</p>
+    </div>
+  </div>
+  <img class="layar" src="img/beranda.webp" width="2880" height="1800" alt="Beranda Zaruna berisi data contoh: saldo kas, grafik pendapatan dan biaya, stok menipis, dan jurnal terakhir" fetchpriority="high">
+</section>
+
+<section class="coba" id="coba">
+  <div class="judul">
+    <h2>Satu penjualan, semua catatan terisi</h2>
+    <p>Coba sendiri: ketuk barang di bawah seperti kasir. Struk, stok, dan jurnalnya berubah saat itu juga.</p>
+  </div>
+  <div class="simulasi">
+    <div class="barang" id="barang" role="group" aria-label="Pilih barang"></div>
+    <div class="struk" aria-live="polite">
+      <h3>Struk</h3>
+      <div id="struk"></div>
+      <button type="button" class="ulang" id="ulang">Mulai lagi</button>
+    </div>
+    <div class="catatan">
+      <h3>Jurnal umum</h3>
+      <div class="gulir" tabindex="0" role="region" aria-label="Jurnal umum"><table><thead><tr><th>Akun</th><th>Debit</th><th>Kredit</th></tr></thead><tbody id="jurnal"></tbody></table></div>
+      <p class="laba">Laba kotor dari penjualan ini <b id="laba"></b></p>
+    </div>
+  </div>
+</section>
+
+<section class="data" id="data">
+  <h2>Datanya satu folder di komputermu</h2>
+  <div class="data-i">
+    <p class="folder"><span>Local</span><span>Zaruna</span><span>data</span><b>buku.db</b></p>
+    <ul>
+      <li><b>Tidak dikirim ke mana pun.</b> Aplikasi berjalan tanpa internet, dan kami tidak menyimpan salinan datamu.</li>
+      <li><b>Backup setiap hari.</b> Salinan dibuat otomatis ke folder yang kamu pilih, misalnya flashdisk.</li>
+      <li><b>Tetap bisa dibuka.</b> Saat langganan habis, kamu masih bisa melihat laporan, mengekspor ke Excel, dan mengambil backup.</li>
+      <li><b>Online kalau perlu.</b> Pakai domainmu sendiri untuk membuka aplikasi dari luar. Datanya tetap di komputermu.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="tim">
+  <div class="tim-t">
+    <h2>Pasang sekali, seluruh tim ikut memakai</h2>
+    <p>Zaruna dipasang di satu komputer utama. HP dan komputer lain di WiFi yang sama cukup membuka alamatnya di browser atau memindai kode QR.</p>
+    <p>Setiap orang masuk dengan akunnya sendiri. Pemilik menentukan siapa boleh melihat dan mengubah apa. Kasir, misalnya, tidak bisa membuka laporan keuangan.</p>
+  </div>
+  <div class="hp">
+    <figure><img src="img/hp-beranda.webp" width="780" height="1600" loading="lazy" alt="Beranda pemilik di HP: saldo kas dan grafik enam bulan"><figcaption>Pemilik memantau kas</figcaption></figure>
+    <figure><img src="img/hp-barang.webp" width="780" height="1600" loading="lazy" alt="Daftar barang dan stok di HP"><figcaption>Gudang mengecek stok</figcaption></figure>
+    <figure><img src="img/hp-absen.webp" width="780" height="1600" loading="lazy" alt="Absensi karyawan di HP"><figcaption>Karyawan absen masuk</figcaption></figure>
+  </div>
+</section>
+
+<section class="kertas">
+  <div class="judul">
+    <h2>Dokumen rapi, siap dikirim</h2>
+    <p>Invoice, penawaran, PO, surat, slip gaji, dan struk memakai kop dan logo usahamu. Pilih gayanya, lalu cetak atau simpan sebagai PDF.</p>
+  </div>
+  <div class="lembar">
+    <img src="img/invoice-modern.webp" width="1131" height="1600" loading="lazy" alt="Contoh invoice gaya Modern dengan rincian, PPN, dan kotak total">
+    <img src="img/struk-58.webp" width="658" height="1900" loading="lazy" alt="Contoh struk kasir 58 mm">
+    <img src="img/invoice-klasik.webp" width="1131" height="1600" loading="lazy" alt="Contoh invoice gaya Klasik dengan kop bergaris">
+  </div>
+</section>
+
+<section class="modul" id="modul">
+  <div class="judul">
+    <h2>Bayar hanya modul yang dipakai</h2>
+    <p>Langganan per bulan atau per tahun. Tambah modul kapan saja, dan isinya langsung tersambung dengan data yang sudah ada.</p>
+  </div>
+  <div class="daftar">
+    <div><h3>Jualan</h3><ul><li><b>Kasir</b> scan barcode dan QR, struk, buka-tutup kasir</li><li><b>Invoice</b> tagihan, pembayaran, dan piutang</li><li><b>Penawaran</b> bisa langsung dijadikan invoice</li><li><b>Membership</b> anggota, diskon, dan poin</li></ul></div>
+    <div><h3>Barang</h3><ul><li><b>Barang, Jasa &amp; Stok</b> kartu stok, label barcode, dan panduan menata toko</li><li><b>Vendor &amp; Pembelian</b> PO, tagihan masuk, dan hutang</li></ul></div>
+    <div><h3>Keuangan</h3><ul><li><b>Jurnal &amp; Laporan</b> laba rugi, neraca, dan arus kas</li><li><b>Kas Kecil</b> belanja harian dengan foto nota</li><li><b>Grafik Owner</b> penjualan, laba, dan kas</li></ul></div>
+    <div><h3>Kantor</h3><ul><li><b>Surat</b> surat keluar dan surat masuk</li><li><b>Formulir</b> buat sendiri dan bagikan ke tim</li><li><b>Karyawan &amp; Gaji</b> slip gaji dan jurnal otomatis</li><li><b>Online &amp; Website</b> domain sendiri dan katalog di website</li></ul></div>
+  </div>
+  <p class="selalu"><b>Selalu tersedia:</b> absensi, berbagi dokumen, pengguna dan hak akses, serta backup.</p>
+</section>
+
+<section class="mulai" id="mulai">
+  <div>
+    <h2>Mulai dalam tiga langkah</h2>
+    <ol>
+      <li><b>Unduh dan buka Zaruna.exe.</b> Pilih Ya saat Windows meminta izin, supaya timmu bisa ikut mengakses.</li>
+      <li><b>Isi nama usaha dan akun pemilik.</b> Pilih data contoh toko atau jasa kalau ingin mencoba dulu.</li>
+      <li><b>Hapus data contoh, lalu catat usahamu.</b> Semua modul terbuka selama 30 hari.</li>
+    </ol>
+    <a class="tbl besar" data-unduh href="#mulai">Unduh untuk Windows</a>
+    <p class="ket">Windows 10 atau 11, 64-bit. Ukuran 85 MB.</p>
+  </div>
+  <img src="img/kasir.webp" width="2880" height="1800" loading="lazy" alt="Layar kasir Zaruna dengan daftar barang dan keranjang belanja">
+</section>
+
+<section class="tanya" id="tanya">
+  <h2>Yang sering ditanyakan</h2>
+  <div>
+    <details open><summary>Kenapa Windows menampilkan peringatan saat dibuka?</summary><p>Zaruna belum memakai sertifikat penerbit berbayar, jadi Windows belum mengenalnya. Pastikan kamu mengunduhnya dari halaman ini, lalu pilih <b>More info</b> dan <b>Run anyway</b>.</p></details>
+    <details><summary>Apakah butuh internet?</summary><p>Tidak untuk pemakaian sehari-hari. Tim cukup tersambung ke WiFi atau jaringan yang sama. Internet hanya diperlukan kalau kamu ingin membukanya dari luar lewat domain sendiri.</p></details>
+    <details><summary>Bisa dipasang di HP, Mac, atau Linux?</summary><p>Aplikasi utamanya hanya untuk Windows. HP, Mac, dan Linux tetap bisa memakainya lewat browser selama komputer utama menyala.</p></details>
+    <details><summary>Bagaimana kalau komputernya rusak?</summary><p>Pasang Zaruna di komputer lain, lalu pulihkan dari backup. Karena itu, simpan backup di flashdisk atau tempat lain, jangan hanya di komputer yang sama.</p></details>
+    <details><summary>Apa yang terjadi setelah 30 hari?</summary><p>Pilih modul yang ingin dilanjutkan. Tanpa langganan, data tetap bisa dilihat, diekspor, dan dibackup, tetapi tidak bisa ditambah.</p></details>
+    <details><summary>Apakah pajak dihitung otomatis?</summary><p>PPN bisa dihitung di invoice dan pembelian. PPh 21 dan BPJS masih diisi sendiri.</p></details>
+  </div>
+</section>
+</main>
+
+<footer>
+  <p class="akhir">Data di tanganmu.</p>
+  <div><a class="tbl besar" data-unduh href="#mulai">Unduh untuk Windows</a><p id="kontak" hidden></p></div>
+  <p class="wm" aria-hidden="true">Zaruna</p>
+  <small>Gambar aplikasi memakai data contoh. Huruf Plus Jakarta Sans, <a href="font-lisensi.txt">lisensi SIL OFL</a>.</small>
+</footer>
+<script src="atur.js"></script><script src="halaman.js"></script>
+</body>
+</html>
